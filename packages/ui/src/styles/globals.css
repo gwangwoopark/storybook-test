@@ -5,78 +5,123 @@
 @source "../../../components/**/*.{ts,tsx}";
 @source "../**/*.{ts,tsx}";
 
+@theme {
+  --font-family-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-family-pretendard: var(--font-pretendard), ui-sans-serif, system-ui, sans-serif;
+}
 
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --radius: 0.65rem;
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #5D3898;
+  --primary-foreground: #ffffff;
+  --secondary: #1C3658;
+  --secondary-foreground: #ffffff;
+  --muted: #f8f9fa;
+  --muted-foreground: #6c757d;
+  --accent: #B89BE6;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #5D3898;
+  --chart-1: #5D3898;
+  --chart-2: #1C3658;
+  --chart-3: #B89BE6;
+  --chart-4: #ACC6E9;
+  --chart-5: #794EBF;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #5D3898;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #B89BE6;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #5D3898;
+  
+  /* Brand Colors */
+  --dreaming-purple: #5D3898;
+  --arising-blue: #1C3658;
+  --potential-black: #000000;
+  --fragrance-violet: #B89BE6;
+  --inspiring-blue: #ACC6E9;
+  --twinkling-white: #ffffff;
+  
+  /* Brand Color Gradations - 브랜드 가이드 기준 */
+  --dreaming-purple-50: #ECE1FF;
+  --dreaming-purple-100: #DBC4FF;
+  --dreaming-purple-200: #B89BE6;
+  --dreaming-purple-300: #9564E3;
+  --dreaming-purple-400: #794EBF;
+  --dreaming-purple-500: #794EBF;
+  --dreaming-purple-600: #9564E3;
+  --dreaming-purple-700: #B89BE6;
+  --dreaming-purple-800: #DBC4FF;
+  --dreaming-purple-900: #5D3898;
+  
+  --arising-blue-50: #E6EDF8;
+  --arising-blue-100: #ACC6E9;
+  --arising-blue-200: #90B2DF;
+  --arising-blue-300: #5D82B3;
+  --arising-blue-400: #315079;
+  --arising-blue-500: #315079;
+  --arising-blue-600: #5D82B3;
+  --arising-blue-700: #90B2DF;
+  --arising-blue-800: #ACC6E9;
+  --arising-blue-900: #1C3658;
+  
+  
+  --potential-black-50: #ffffff;
+  --potential-black-100: #DDDDDD;
+  --potential-black-200: #979797;
+  --potential-black-300: #6A6A6A;
+  --potential-black-400: #3F3F3F;
+  --potential-black-500: #262626;
+  --potential-black-600: #1a1a1a;
+  --potential-black-700: #0d0d0d;
+  --potential-black-800: #050505;
+  --potential-black-900: #000000;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #1a1a1a;
+  --card-foreground: #ffffff;
+  --popover: #1a1a1a;
+  --popover-foreground: #ffffff;
+  --primary: #B89BE6;
+  --primary-foreground: #000000;
+  --secondary: #ACC6E9;
+  --secondary-foreground: #000000;
+  --muted: #262626;
+  --muted-foreground: #a1a1aa;
+  --accent: #5D3898;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --border: #374151;
+  --input: #374151;
+  --ring: #B89BE6;
+  --chart-1: #B89BE6;
+  --chart-2: #ACC6E9;
+  --chart-3: #5D3898;
+  --chart-4: #1C3658;
+  --chart-5: #9564E3;
+  --sidebar: #000000;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #B89BE6;
+  --sidebar-primary-foreground: #000000;
+  --sidebar-accent: #5D3898;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #374151;
+  --sidebar-ring: #B89BE6;
 }
 
 @theme inline {
@@ -125,4 +170,156 @@
   body {
     @apply bg-background text-foreground;
   }
+  
+  /* Restore semantic heading sizes (Tailwind resets remove these) */
+  h1 {
+    font-size: 2rem; /* 32px */
+    font-weight: 700;
+    line-height: 2.5rem;
+    margin: 0;
+  }
+  
+  h2 {
+    font-size: 1.5rem; /* 24px */
+    font-weight: 600;
+    line-height: 2rem;
+    margin: 0;
+  }
+  
+  h3 {
+    font-size: 1.25rem; /* 20px */
+    font-weight: 600;
+    line-height: 1.75rem;
+    margin: 0;
+  }
+  
+  h4 {
+    font-size: 1.125rem; /* 18px */
+    font-weight: 600;
+    line-height: 1.75rem;
+    margin: 0;
+  }
+  
+  h5 {
+    font-size: 1rem; /* 16px */
+    font-weight: 600;
+    line-height: 1.5rem;
+    margin: 0;
+  }
+  
+  h6 {
+    font-size: 0.875rem; /* 14px */
+    font-weight: 600;
+    line-height: 1.25rem;
+    margin: 0;
+  }
+}
+
+@layer utilities {
+  .font-primary {
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  }
+  
+  .font-secondary {
+    font-family: var(--font-pretendard), ui-sans-serif, system-ui, sans-serif;
+  }
+  
+  /* Legacy aliases for backward compatibility */
+  .font-pretendard {
+    font-family: var(--font-pretendard), ui-sans-serif, system-ui, sans-serif;
+  }
+  
+  .font-korean {
+    font-family: var(--font-pretendard), ui-sans-serif, system-ui, sans-serif;
+  }
+  
+  /* Brand Color Utilities */
+  .text-dreaming-purple { color: var(--dreaming-purple); }
+  .text-arising-blue { color: var(--arising-blue); }
+  .text-potential-black { color: var(--potential-black); }
+  .text-fragrance-violet { color: var(--fragrance-violet); }
+  .text-inspiring-blue { color: var(--inspiring-blue); }
+  .text-twinkling-white { color: var(--twinkling-white); }
+  
+  .bg-dreaming-purple { background-color: var(--dreaming-purple); }
+  .bg-arising-blue { background-color: var(--arising-blue); }
+  .bg-potential-black { background-color: var(--potential-black); }
+  .bg-fragrance-violet { background-color: var(--fragrance-violet); }
+  .bg-inspiring-blue { background-color: var(--inspiring-blue); }
+  .bg-twinkling-white { background-color: var(--twinkling-white); }
+  
+  .border-dreaming-purple { border-color: var(--dreaming-purple); }
+  .border-arising-blue { border-color: var(--arising-blue); }
+  .border-potential-black { border-color: var(--potential-black); }
+  .border-fragrance-violet { border-color: var(--fragrance-violet); }
+  .border-inspiring-blue { border-color: var(--inspiring-blue); }
+  .border-twinkling-white { border-color: var(--twinkling-white); }
+  
+  /* Brand Color Gradations */
+  .text-dreaming-purple-50 { color: var(--dreaming-purple-50); }
+  .text-dreaming-purple-100 { color: var(--dreaming-purple-100); }
+  .text-dreaming-purple-200 { color: var(--dreaming-purple-200); }
+  .text-dreaming-purple-300 { color: var(--dreaming-purple-300); }
+  .text-dreaming-purple-400 { color: var(--dreaming-purple-400); }
+  .text-dreaming-purple-500 { color: var(--dreaming-purple-500); }
+  .text-dreaming-purple-600 { color: var(--dreaming-purple-600); }
+  .text-dreaming-purple-700 { color: var(--dreaming-purple-700); }
+  .text-dreaming-purple-800 { color: var(--dreaming-purple-800); }
+  .text-dreaming-purple-900 { color: var(--dreaming-purple-900); }
+  
+  .bg-dreaming-purple-50 { background-color: var(--dreaming-purple-50); }
+  .bg-dreaming-purple-100 { background-color: var(--dreaming-purple-100); }
+  .bg-dreaming-purple-200 { background-color: var(--dreaming-purple-200); }
+  .bg-dreaming-purple-300 { background-color: var(--dreaming-purple-300); }
+  .bg-dreaming-purple-400 { background-color: var(--dreaming-purple-400); }
+  .bg-dreaming-purple-500 { background-color: var(--dreaming-purple-500); }
+  .bg-dreaming-purple-600 { background-color: var(--dreaming-purple-600); }
+  .bg-dreaming-purple-700 { background-color: var(--dreaming-purple-700); }
+  .bg-dreaming-purple-800 { background-color: var(--dreaming-purple-800); }
+  .bg-dreaming-purple-900 { background-color: var(--dreaming-purple-900); }
+  
+  .text-arising-blue-50 { color: var(--arising-blue-50); }
+  .text-arising-blue-100 { color: var(--arising-blue-100); }
+  .text-arising-blue-200 { color: var(--arising-blue-200); }
+  .text-arising-blue-300 { color: var(--arising-blue-300); }
+  .text-arising-blue-400 { color: var(--arising-blue-400); }
+  .text-arising-blue-500 { color: var(--arising-blue-500); }
+  .text-arising-blue-600 { color: var(--arising-blue-600); }
+  .text-arising-blue-700 { color: var(--arising-blue-700); }
+  .text-arising-blue-800 { color: var(--arising-blue-800); }
+  .text-arising-blue-900 { color: var(--arising-blue-900); }
+  
+  .bg-arising-blue-50 { background-color: var(--arising-blue-50); }
+  .bg-arising-blue-100 { background-color: var(--arising-blue-100); }
+  .bg-arising-blue-200 { background-color: var(--arising-blue-200); }
+  .bg-arising-blue-300 { background-color: var(--arising-blue-300); }
+  .bg-arising-blue-400 { background-color: var(--arising-blue-400); }
+  .bg-arising-blue-500 { background-color: var(--arising-blue-500); }
+  .bg-arising-blue-600 { background-color: var(--arising-blue-600); }
+  .bg-arising-blue-700 { background-color: var(--arising-blue-700); }
+  .bg-arising-blue-800 { background-color: var(--arising-blue-800); }
+  .bg-arising-blue-900 { background-color: var(--arising-blue-900); }
+  
+  
+  .text-potential-black-50 { color: var(--potential-black-50); }
+  .text-potential-black-100 { color: var(--potential-black-100); }
+  .text-potential-black-200 { color: var(--potential-black-200); }
+  .text-potential-black-300 { color: var(--potential-black-300); }
+  .text-potential-black-400 { color: var(--potential-black-400); }
+  .text-potential-black-500 { color: var(--potential-black-500); }
+  .text-potential-black-600 { color: var(--potential-black-600); }
+  .text-potential-black-700 { color: var(--potential-black-700); }
+  .text-potential-black-800 { color: var(--potential-black-800); }
+  .text-potential-black-900 { color: var(--potential-black-900); }
+  
+  .bg-potential-black-50 { background-color: var(--potential-black-50); }
+  .bg-potential-black-100 { background-color: var(--potential-black-100); }
+  .bg-potential-black-200 { background-color: var(--potential-black-200); }
+  .bg-potential-black-300 { background-color: var(--potential-black-300); }
+  .bg-potential-black-400 { background-color: var(--potential-black-400); }
+  .bg-potential-black-500 { background-color: var(--potential-black-500); }
+  .bg-potential-black-600 { background-color: var(--potential-black-600); }
+  .bg-potential-black-700 { background-color: var(--potential-black-700); }
+  .bg-potential-black-800 { background-color: var(--potential-black-800); }
+  .bg-potential-black-900 { background-color: var(--potential-black-900); }
 }
